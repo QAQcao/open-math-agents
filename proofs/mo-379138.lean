@@ -1,9 +1,4 @@
 import OMAStatements.S_mo_379138
-import Mathlib.Analysis.LocallyConvex.Separation
-import Mathlib.Analysis.Convex.Function
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Ring
 
 /-!
 Source: https://mathoverflow.net/questions/379138
