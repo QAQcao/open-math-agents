@@ -1,5 +1,4 @@
 import OMAStatements.S_oeis_a264100
-import Mathlib.Algebra.BigOperators.Intervals
 
 open OMA.S_oeis_a264100 Finset
 
