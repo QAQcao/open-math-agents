@@ -1,7 +1,5 @@
 import OMAReductions.R_Arxiv_2607_27197_maxwell_conjecture_variants_polynomial_bound_R4_H2_R1
-import Mathlib.Algebra.MvPolynomial.Degrees
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.LinearAlgebra.Dimension.Constructions
+import Mathlib
 
 /-! Construct a vanishing polynomial from the kernel of evaluation on a finite sample. -/
 

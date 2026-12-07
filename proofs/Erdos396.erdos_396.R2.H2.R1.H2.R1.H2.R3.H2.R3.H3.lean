@@ -1,6 +1,5 @@
 import OMAReductions.R_Erdos396_erdos_396_R2_H2_R1_H2_R1_H2_R3_H2_R3
-import Mathlib.Data.Nat.Log
-import Mathlib.Data.Nat.Prime.Basic
+import Mathlib
 
 open Nat
 

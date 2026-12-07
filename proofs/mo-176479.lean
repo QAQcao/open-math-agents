@@ -1,8 +1,5 @@
 import OMAStatements.S_mo_176479
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.FieldSimp
+import Mathlib
 
 open OMA.S_mo_176479
 

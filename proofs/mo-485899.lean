@@ -1,7 +1,5 @@
 import OMAStatements.S_mo_485899
-import Mathlib.Combinatorics.SimpleGraph.Finite
-import Mathlib.Data.Fintype.Sum
-import Mathlib.Data.Fin.VecNotation
+import Mathlib
 
 /-!
 A seven-vertex counterexample to CC_GEN, already with a one-vertex clique.

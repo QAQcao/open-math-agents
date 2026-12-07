@@ -1,8 +1,5 @@
 import OMAStatements.S_oeis_a067016
-import Mathlib.Tactic.IntervalCases
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.SplitIfs
-import Mathlib.Algebra.Ring.Commute
+import Mathlib
 
 -- Original Lean proof by @ivillar.
 
