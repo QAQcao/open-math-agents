@@ -1,9 +1,4 @@
 import OMAStatements.S_oeis_a243514
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Data.Fintype.Fin
-import Mathlib.Tactic.IntervalCases
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Ring
 open OMA.S_oeis_a243514
 
 def Z1 (s : WordState) : ℕ := min s.1.val 4
