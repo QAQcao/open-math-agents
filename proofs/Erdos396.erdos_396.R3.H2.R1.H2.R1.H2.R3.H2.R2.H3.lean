@@ -1,7 +1,5 @@
 import OMAReductions.R_Erdos396_erdos_396_R3_H2_R1_H2_R1_H2_R3_H2_R2
 import Mathlib
-import Mathlib.Order.Interval.Finset.Nat
-import Mathlib.Data.Nat.Prime.Basic
 
 open Nat
 
